@@ -5,4 +5,6 @@
 ### Instructor: Tom Day
 
 ### Students:
+
 * Sam Stoodent
+Andrei Jankovic
